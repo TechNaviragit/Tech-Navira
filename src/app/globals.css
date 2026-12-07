@@ -1,26 +1,156 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  /* Brand & Surface Colors */
+  --color-deep-black: #101113;
+  --color-on-deep-black: #F5F2EA;
+  --color-champagne-gold: #C5A46D;
+  --color-on-champagne-gold: #101113;
+  --color-warm-ivory: #F5F2EA;
+  --color-on-warm-ivory: #101113;
+  --color-surface: #101113;
+  --color-on-surface: #F5F2EA;
+  --color-surface-elevated: #1B1C1E;
+  --color-on-surface-elevated: #F5F2EA;
+  --color-surface-card: #16171A;
+  --color-on-surface-card: #F5F2EA;
+  --color-surface-light: #F5F2EA;
+  --color-on-surface-light: #101113;
+  --color-surface-light-card: #FEFCF8;
+  --color-on-surface-light-card: #1C1C17;
+
+  /* Muted & Gold Variants */
+  --color-ivory-muted: #ADABA4;
+  --color-ivory-subtle: #C9C6BF;
+  --color-dark-muted: #5F5E58;
+  --color-gold-light: #E5C188;
+  --color-gold-muted: #8F7340;
+  --color-gold-border: #5B4315;
+  --color-border-subtle: #303032;
+  --color-border-light: #E5E2DA;
+  --color-primary: #C5A46D;
+  --color-on-primary: #101113;
+  --color-secondary: #1B1C1E;
+  --color-on-secondary: #F5F2EA;
+  --color-error: #FF897D;
+  --color-on-error: #410002;
+
+  /* Approved Typography Families */
+  --font-display: var(--font-playfair), Georgia, serif;
+  --font-headline: var(--font-playfair), Georgia, serif;
+  --font-title: var(--font-inter), Arial, sans-serif;
+  --font-body: var(--font-inter), Arial, sans-serif;
+  --font-label: var(--font-inter), Arial, sans-serif;
+
+  /* Responsive Typography Scale */
+  /* Hero H1: Desktop 56-64px (60px), Mobile 36-42px (38px) */
+  --text-display-lg: 3.75rem;
+  --text-display-lg--line-height: 4.25rem;
+  --text-display-lg--letter-spacing: -0.02em;
+  --text-display-lg--font-weight: 600;
+
+  --text-display-lg-mobile: 2.375rem;
+  --text-display-lg-mobile--line-height: 2.875rem;
+  --text-display-lg-mobile--letter-spacing: -0.015em;
+  --text-display-lg-mobile--font-weight: 600;
+
+  /* Section H2: Desktop 40-48px (44px), Mobile 30-34px (32px) */
+  --text-headline-lg: 2.75rem;
+  --text-headline-lg--line-height: 3.25rem;
+  --text-headline-lg--letter-spacing: -0.015em;
+  --text-headline-lg--font-weight: 600;
+
+  --text-headline-lg-mobile: 2rem;
+  --text-headline-lg-mobile--line-height: 2.5rem;
+  --text-headline-lg-mobile--letter-spacing: -0.01em;
+  --text-headline-lg-mobile--font-weight: 600;
+
+  /* Subheading H3: Desktop 24-28px (28px), Mobile 21-24px (22px) */
+  --text-headline-md: 1.75rem;
+  --text-headline-md--line-height: 2.25rem;
+  --text-headline-md--letter-spacing: -0.01em;
+  --text-headline-md--font-weight: 600;
+
+  /* Card Heading: Desktop 20-24px (22px) */
+  --text-headline-sm: 1.375rem;
+  --text-headline-sm--line-height: 1.875rem;
+  --text-headline-sm--letter-spacing: -0.005em;
+  --text-headline-sm--font-weight: 600;
+
+  --text-title-md: 1rem;
+  --text-title-md--line-height: 1.5rem;
+  --text-title-md--font-weight: 600;
+
+  /* Body Paragraph: 16-18px */
+  --text-body-lg: 1.125rem;
+  --text-body-lg--line-height: 1.75rem;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 1rem;
+  --text-body-md--line-height: 1.625rem;
+  --text-body-md--font-weight: 400;
+
+  /* Small Text: 12-14px */
+  --text-body-sm: 0.875rem;
+  --text-body-sm--line-height: 1.375rem;
+  --text-body-sm--font-weight: 400;
+
+  /* Navigation & Button Text: 14-16px */
+  --text-label-lg: 0.9375rem;
+  --text-label-lg--line-height: 1.375rem;
+  --text-label-lg--letter-spacing: 0.01em;
+  --text-label-lg--font-weight: 500;
+
+  --text-label-md: 0.75rem;
+  --text-label-md--line-height: 1rem;
+  --text-label-md--letter-spacing: 0.03em;
+  --text-label-md--font-weight: 500;
+
+  --text-label-sm: 0.75rem;
+  --text-label-sm--line-height: 1rem;
+  --text-label-sm--letter-spacing: 0.04em;
+  --text-label-sm--font-weight: 500;
+
+  /* Spacing Tokens */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section-sm: 48px;
+  --spacing-section-lg: 96px;
+  --spacing-page-margin: 24px;
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-DEFAULT: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  background-color: #101113;
+  color: #F5F2EA;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #101113;
+  color: #F5F2EA;
+  font-family: var(--font-inter), Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-playfair), Georgia, serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
