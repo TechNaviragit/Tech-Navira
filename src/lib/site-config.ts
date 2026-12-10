@@ -12,6 +12,10 @@ export const SITE_CONFIG = {
   },
   logoSrc: "/images/tech-navira-logo.png",
   logoAlt: "TECH NAVIRA Logo",
+  socialLinks: [
+    "https://github.com/TechNaviragit",
+    "https://www.instagram.com/technavira",
+  ],
 } as const;
 
 export const NAV_LINKS = [

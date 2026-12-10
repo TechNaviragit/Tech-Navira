@@ -94,6 +94,7 @@ const structuredData = {
       url: SITE_CONFIG.url,
       logo: `${SITE_CONFIG.url}${SITE_CONFIG.logoSrc}`,
       email: SITE_CONFIG.email,
+      sameAs: [...SITE_CONFIG.socialLinks],
       contactPoint: {
         "@type": "ContactPoint",
         contactType: "sales",
