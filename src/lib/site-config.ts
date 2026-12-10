@@ -1,6 +1,7 @@
 export const SITE_CONFIG = {
   brandName: "TECH NAVIRA",
   tagline: "Software Automation & Digital Services",
+  url: "https://technavira.com",
   email: "technavira@gmail.com",
   hours: "Mon – Sat · 9:30 AM – 7:00 PM IST",
   whatsappNumber: "919336439733",
